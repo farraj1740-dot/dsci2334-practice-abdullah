@@ -3,8 +3,7 @@ import streamlit as st
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-st.title("BookNest Library Dashboard")          # add your name here
-
+st.title("BookNest Library Dashboard — Abdullah Farraj Aldoussari")
 df = pd.read_csv("loans.csv")
 
 branch = st.sidebar.selectbox("Branch", ["All", "King Fahd", "Al Nakheel", "Al Yasmin"], index=0)
